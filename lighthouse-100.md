@@ -4,7 +4,7 @@ Every public page aims for 100 in all four Lighthouse categories (Performance, A
 
 **Why:** the owner, 11/08/26: "gawin 100% Lighthouse para sa mga projects". Most visitors are on phones. The score stands in for how fast and usable a page is for them, and the reports name exactly what to fix.
 
-**How to apply:** measure, read the reports, fix, then measure again. The details below come from scriptovernovel.music v0.97 and v1.1 (its Progress_Timeline has both, worked through).
+**How to apply:** measure, read the reports, fix, then measure again. The details below come from scriptovernovel.music v5.14 and v6.4 (its Progress_Timeline has both, worked through).
 
 ## Measure the same way every time
 
