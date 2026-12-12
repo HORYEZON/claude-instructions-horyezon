@@ -30,6 +30,7 @@ The index imports each rule with `@claude-instructions/<file>.md`. Claude Code r
 | --- | --- |
 | [`reply-language.md`](reply-language.md) | Reply in Tagalog when the owner writes Tagalog; repo docs, comments and commits stay in English |
 | [`answer-questions-dont-fix-unasked.md`](answer-questions-dont-fix-unasked.md) | A question gets an answer. A bug found along the way is reported, and fixed only when asked |
+| [`ask-with-choices.md`](ask-with-choices.md) | A decision the owner must make is asked as multiple choice (AskUserQuestion), with a recommended option, before building |
 | [`small-change-light-process.md`](small-change-light-process.md) | Size the testing to the risk. No browser tests for a reorder, a text change or a colour |
 | [`no-deploy-wait.md`](no-deploy-wait.md) | After a push, don't wait for Vercel or re-test the live site |
 | [`delete-worktrees-after-ship.md`](delete-worktrees-after-ship.md) | Delete your own `<project>-<task>` worktree folders once the task is pushed, and nothing else |
