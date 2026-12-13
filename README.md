@@ -45,6 +45,7 @@ The index imports each rule with `@claude-instructions/<file>.md`. Claude Code r
 | [`per-task-delivery-workflow.md`](per-task-delivery-workflow.md) | A finished task is tested, documented, branched (`name-MMDDYY`), committed, merged, pushed, and gets a release note |
 | [`parallel-sessions-commit-scope.md`](parallel-sessions-commit-scope.md) | Several sessions share a repo: stage explicit paths, never `git add -A` |
 | [`public-facing-release-notes.md`](public-facing-release-notes.md) | Every visitor-facing change files a draft release note in plain words |
+| [`product-docs-sync.md`](product-docs-sync.md) | A product task that changed its User Training or Progress Timeline ends with `yarn docs:sync` in horyezon.dev, so the downloads there follow |
 
 **Code rules**
 

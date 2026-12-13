@@ -9,6 +9,7 @@ Every time a task the user gives is finished, run this delivery workflow. Also r
 5. **Merge to main** — merge the branch into `main`.
 6. **Push** — push `main`.
 7. **Release note** — if the change is visitor-facing, file a draft one with `yarn release-note` (see the public-facing release notes rule).
+8. **Docs sync** — in a product repo, if the task changed `Docs/User_Training.md` or `Docs/Progress_Timeline.md`, refresh horyezon.dev's copies of them (see the product docs sync rule).
 
 **Why:** the user wants each task shipped end-to-end on its own dated branch with a proper summary/description, tested before it lands, then merged and pushed without a separate round-trip.
 

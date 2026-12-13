@@ -21,6 +21,7 @@ Project-specific facts (env quirks, pending decisions, one-off history) stay in 
 @claude-instructions/per-task-delivery-workflow.md
 @claude-instructions/parallel-sessions-commit-scope.md
 @claude-instructions/public-facing-release-notes.md
+@claude-instructions/product-docs-sync.md
 
 ## Code rules
 
