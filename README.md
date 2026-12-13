@@ -53,6 +53,7 @@ The index imports each rule with `@claude-instructions/<file>.md`. Claude Code r
 | [`swagger-update-rule.md`](swagger-update-rule.md) | A new or changed API route updates `lib/openapi.ts` |
 | [`shared-form-primitives.md`](shared-form-primitives.md) | Admin dropdowns and date fields use the shared components, never native widgets |
 | [`modal-scroll-lock.md`](modal-scroll-lock.md) | Every full-screen overlay locks the page behind it (`useLockBodyScroll`) |
+| [`toast-and-sound.md`](toast-and-sound.md) | Every action a feature offers answers with a toast and its sound, the same way everywhere (`lib/toast.ts`, `toggleSaved` / `toggleStaged`) |
 | [`shared-font-selection.md`](shared-font-selection.md) | Every project's font pickers offer the same 26 fonts (24 in a paid product), from `lib/fonts/catalog.ts` |
 | [`lighthouse-100.md`](lighthouse-100.md) | Public pages aim for 100 in all four Lighthouse categories on mobile: how to measure, what to fix, no gaming the score |
 
